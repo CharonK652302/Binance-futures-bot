@@ -1,0 +1,30 @@
+2026-05-09 14:47:46 | INFO     | cli:206 | ============================================================
+2026-05-09 14:47:46 | INFO     | cli:207 | Trading Bot started | args: {'symbol': None, 'side': None, 'order_type': None, 'quantity': None, 'price': None, 'tif': 'GTC', 'balance': False, 'open_orders': False, 'price_check': False, 'ping': True}
+2026-05-09 14:47:46 | DEBUG    | client:45 | BinanceClient initialized with testnet URL: https://demo-fapi.binance.com
+2026-05-09 14:47:46 | DEBUG    | client:78 | API REQUEST | GET /fapi/v1/ping | params: {}
+2026-05-09 14:47:47 | DEBUG    | client:90 | API RESPONSE | status: 200 | body: {}
+2026-05-09 14:47:47 | INFO     | client:123 | Ping successful — Binance Testnet is reachable.
+2026-05-09 14:48:00 | INFO     | cli:206 | ============================================================
+2026-05-09 14:48:00 | INFO     | cli:207 | Trading Bot started | args: {'symbol': None, 'side': None, 'order_type': None, 'quantity': None, 'price': None, 'tif': 'GTC', 'balance': True, 'open_orders': False, 'price_check': False, 'ping': False}
+2026-05-09 14:48:00 | DEBUG    | client:45 | BinanceClient initialized with testnet URL: https://demo-fapi.binance.com
+2026-05-09 14:48:00 | DEBUG    | client:78 | API REQUEST | GET /fapi/v2/account | params: {'timestamp': 1778318280114, 'signature': '15b4c6c0f19653092829138310c56ce39ca5a705b64fd89345e6eba41332ee61'}
+2026-05-09 14:48:00 | DEBUG    | client:90 | API RESPONSE | status: 200 | body: {"feeTier":0,"canTrade":true,"canDeposit":true,"canWithdraw":true,"feeBurn":true,"tradeGroupId":-1,"updateTime":0,"multiAssetsMargin":false,"totalInitialMargin":"0.00000000","totalMaintMargin":"0.00000000","totalWalletBalance":"5000.00000000","totalUnrealizedProfit":"0.00000000","totalMarginBalance":"5000.00000000","totalPositionInitialMargin":"0.00000000","totalOpenOrderInitialMargin":"0.00000000","totalCrossWalletBalance":"5000.00000000","totalCrossUnPnl":"0.00000000","availableBalance":"5000.
+2026-05-09 14:48:00 | INFO     | cli:151 | Balance check: $5000.00 USDT available
+2026-05-09 14:48:11 | INFO     | cli:206 | ============================================================
+2026-05-09 14:48:11 | INFO     | cli:207 | Trading Bot started | args: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': 0.001, 'price': None, 'tif': 'GTC', 'balance': False, 'open_orders': False, 'price_check': False, 'ping': False}
+2026-05-09 14:48:11 | DEBUG    | client:45 | BinanceClient initialized with testnet URL: https://demo-fapi.binance.com
+2026-05-09 14:48:11 | INFO     | cli:239 | Order validated | Symbol: BTCUSDT | Side: BUY | Type: MARKET | Qty: 0.001 | Price: None
+2026-05-09 14:48:11 | INFO     | orders:67 | Placing MARKET BUY order | Symbol: BTCUSDT | Qty: 0.001
+2026-05-09 14:48:11 | DEBUG    | client:78 | API REQUEST | POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1778318291665, 'signature': '6d7f9f8ab49b7b8c9e0bfcba096e2ab62f9b749a03c6ffebdcd8b8772b3fd23f'}
+2026-05-09 14:48:12 | DEBUG    | client:90 | API RESPONSE | status: 200 | body: {"orderId":13123272259,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"azbOALkyezarlVRQ7e6UD5","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-09 14:48:12 | INFO     | orders:89 | MARKET order placed successfully | OrderID: 13123272259
+2026-05-09 14:48:12 | INFO     | cli:294 | Trading Bot session completed successfully.
+2026-05-09 14:48:21 | INFO     | cli:206 | ============================================================
+2026-05-09 14:48:21 | INFO     | cli:207 | Trading Bot started | args: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': 0.001, 'price': 90000.0, 'tif': 'GTC', 'balance': False, 'open_orders': False, 'price_check': False, 'ping': False}
+2026-05-09 14:48:21 | DEBUG    | client:45 | BinanceClient initialized with testnet URL: https://demo-fapi.binance.com
+2026-05-09 14:48:21 | INFO     | cli:239 | Order validated | Symbol: BTCUSDT | Side: SELL | Type: LIMIT | Qty: 0.001 | Price: 90000.0
+2026-05-09 14:48:21 | INFO     | orders:127 | Placing LIMIT SELL order | Symbol: BTCUSDT | Qty: 0.001 | Price: 90000.0
+2026-05-09 14:48:21 | DEBUG    | client:78 | API REQUEST | POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 90000.0, 'timeInForce': 'GTC', 'timestamp': 1778318301662, 'signature': '602fa6fc041db9f9e4074f34b23e9b1cf9bc9ff5576e267b344e428ef962f44b'}
+2026-05-09 14:48:22 | DEBUG    | client:90 | API RESPONSE | status: 200 | body: {"orderId":13123272511,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"oXCQj34KRrtZpYUfEC6b92","price":"90000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-05-09 14:48:22 | INFO     | orders:152 | LIMIT order placed successfully | OrderID: 13123272511
+2026-05-09 14:48:22 | INFO     | cli:294 | Trading Bot session completed successfully.
